@@ -1,4 +1,4 @@
-export type ProjectId = "javi" | "azartime" | "skedpal" | "nexttarget" | "cowsel" | "dopely";
+export type ProjectId = "dadpad" | "javi" | "azartime" | "skedpal" | "nexttarget" | "cowsel" | "dopely";
 
 export interface Project {
   id: ProjectId;
@@ -24,7 +24,7 @@ export interface ProjectCopy {
   features: string[];
 }
 
-export type ExperienceId = "skedpal" | "techclass" | "dopely" | "cowsel" | "opeqe" | "setorg";
+export type ExperienceId = "dadpad" | "skedpal" | "techclass" | "dopely" | "cowsel" | "opeqe" | "setorg";
 
 export interface ExperienceEntry {
   id: ExperienceId;
@@ -46,6 +46,8 @@ export type SkillId =
   | "prisma"
   | "postgresql"
   | "redis"
+  | "rag"
+  | "pgvector"
   | "testing";
 
 export interface Skill {

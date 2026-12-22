@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alireza Bagheri | Senior Frontend Developer Resume</title>
-    <meta name="description" content="Resume of Alireza Bagheri, Senior Frontend Developer with 8+ years of experience in React, Next.js, TypeScript, NestJS, and production SaaS.">
+    <title>Alireza Bagheri | Senior Frontend Engineer Resume</title>
+    <meta name="description" content="Resume of Alireza Bagheri, Senior Frontend Engineer with 8+ years of experience in React, Next.js, TypeScript, NestJS, RAG, and production SaaS.">
     <meta name="author" content="Alireza Bagheri">
     <meta name="robots" content="index, follow">
-    <meta name="keywords" content="Senior Frontend Developer, React, Next.js, TypeScript, NestJS, React Native, Tailwind CSS, Prisma, PostgreSQL">
+    <meta name="keywords" content="Senior Frontend Engineer, React, Next.js, TypeScript, NestJS, RAG, pgvector, Prisma, PostgreSQL, NextAuth, TipTap, Tailwind CSS">
     <link rel="canonical" href="https://alireza-bagheri.top/resume.html">
     <script type="application/ld+json">
     {
@@ -16,13 +16,13 @@
         "@type": "ProfilePage",
         "name": "Alireza Bagheri Resume",
         "url": "https://alireza-bagheri.top/resume.html",
-        "dateModified": "2026-08-26",
+        "dateModified": "2026-12-22",
         "mainEntity": {
             "@type": "Person",
             "@id": "https://alireza-bagheri.top/#alireza-bagheri",
             "name": "Alireza Bagheri",
-            "jobTitle": "Senior Frontend Developer",
-            "description": "Senior Frontend Developer with 8+ years building scalable web applications using React, Next.js, and TypeScript.",
+            "jobTitle": "Senior Frontend Engineer",
+            "description": "Senior Frontend Engineer with 8+ years building fast, accessible React and Next.js products, including full-stack AI applications.",
             "email": "mailto:alireza7394@gmail.com",
             "telephone": "+989366554441",
             "url": "https://alireza-bagheri.top",
@@ -43,13 +43,14 @@
                 "React", "Next.js", "TypeScript", "JavaScript", "React Native", "Expo",
                 "HTML5", "CSS3", "Tailwind CSS", "Shadcn/UI", "Material UI",
                 "Redux", "Zustand", "React Query", "NestJS", "Node.js", "Prisma",
-                "PostgreSQL", "Redis", "MongoDB", "REST APIs", "Jest", "Cypress",
-                "GitHub Actions", "CI/CD", "AWS S3", "Agile", "WCAG", "Core Web Vitals"
+                "PostgreSQL", "pgvector", "Redis", "MongoDB", "REST APIs", "Jest", "Cypress",
+                "RAG", "OpenAI", "embeddings", "MinIO", "NextAuth", "TipTap", "Zarinpal",
+                "CI/CD", "WCAG", "Core Web Vitals"
             ],
             "worksFor": {
                 "@type": "Organization",
-                "name": "Skedpal",
-                "url": "https://skedpal.com"
+                "name": "Dadpad Yar",
+                "url": "https://dadpadai.ir"
             },
             "alumniOf": [
                 {
@@ -64,6 +65,14 @@
                 }
             ],
             "workExample": [
+                {
+                    "@type": "SoftwareApplication",
+                    "name": "Dadpad Yar",
+                    "url": "https://dadpadai.ir",
+                    "applicationCategory": "BusinessApplication",
+                    "operatingSystem": "Web",
+                    "description": "Persian legal research assistant with cited RAG answers, specialized task agents, drafting jobs, and subscriptions."
+                },
                 {
                     "@type": "SoftwareApplication",
                     "name": "NextTarget",
@@ -117,7 +126,33 @@
             background: white;
         }
 
-        /* Single-column document order. Do not use multi-column, tables, or flex reordering. */
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .toolbar a,
+        .toolbar button {
+            appearance: none;
+            border: 1px solid var(--primary);
+            background: var(--primary);
+            color: #fff;
+            font: inherit;
+            font-size: 10pt;
+            padding: 6px 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .toolbar a.secondary,
+        .toolbar button.secondary {
+            background: #fff;
+            color: var(--primary);
+        }
+
         header {
             padding-bottom: 10px;
             border-bottom: 2px solid var(--primary);
@@ -152,7 +187,7 @@
         }
 
         section {
-            margin-bottom: 13px;
+            margin-bottom: 11px;
         }
 
         h2 {
@@ -185,7 +220,7 @@
         .job,
         .project,
         .edu-item {
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .meta {
@@ -221,10 +256,39 @@
             margin-top: 4px;
         }
 
+        @page {
+            size: A4;
+            margin: 10mm 11mm;
+        }
+
         @media print {
+            .toolbar {
+                display: none;
+            }
+
             body {
-                padding: 8mm 10mm;
-                font-size: 10pt;
+                padding: 0;
+                font-size: 9.5pt;
+                line-height: 1.36;
+            }
+
+            header {
+                margin-bottom: 10px;
+                padding-bottom: 8px;
+            }
+
+            section {
+                margin-bottom: 8px;
+            }
+
+            h2 {
+                margin-bottom: 6px;
+            }
+
+            .job,
+            .project,
+            .edu-item {
+                margin-bottom: 6px;
             }
 
             a {
@@ -248,29 +312,42 @@
             .job,
             .project,
             .edu-item {
+                break-inside: avoid;
                 page-break-inside: avoid;
+            }
+
+            h3,
+            .meta {
+                break-after: avoid;
+                page-break-after: avoid;
             }
         }
     </style>
 </head>
 
 <body itemscope itemtype="https://schema.org/Person">
+    <div class="toolbar">
+        <a href="/Alireza_Bagheri_Senior_Frontend_Engineer_Resume.pdf" download="Alireza_Bagheri_Senior_Frontend_Engineer_Resume.pdf">Download PDF</a>
+        <button type="button" class="secondary" onclick="window.print()">Print</button>
+        <a class="secondary" href="https://alireza-bagheri.top">Portfolio</a>
+    </div>
+
     <header>
         <h1 itemprop="name">Alireza Bagheri</h1>
-        <p class="title" itemprop="jobTitle">Senior Frontend Developer</p>
+        <p class="title" itemprop="jobTitle">Senior Frontend Engineer | React, Next.js &amp; TypeScript</p>
         <address>
             <p>
-                Location: <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><span itemprop="addressLocality">Tabriz</span>, <span itemprop="addressCountry">Iran</span></span>
-                | Availability: Open to Remote
-                | Phone: <a href="tel:+989366554441" itemprop="telephone">+98 936 655 4441</a>
-                | Email: <a href="mailto:alireza7394@gmail.com" itemprop="email">alireza7394@gmail.com</a>
+                <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><span itemprop="addressLocality">Tabriz</span>, <span itemprop="addressCountry">Iran</span></span>
+                · Open to remote (worldwide) and relocation
             </p>
             <p>
-                LinkedIn: <a href="https://www.linkedin.com/in/alireza-bagheri-a6aaa681" itemprop="sameAs">https://www.linkedin.com/in/alireza-bagheri-a6aaa681</a>
+                <a href="tel:+989366554441" itemprop="telephone">+989366554441</a>
+                · <a href="mailto:alireza7394@gmail.com" itemprop="email">alireza7394@gmail.com</a>
+                · <a href="https://www.linkedin.com/in/alireza-bagheri-a6aaa681" itemprop="sameAs">linkedin.com/in/alireza-bagheri-a6aaa681</a>
+                · <a href="https://github.com/alirezab7394" itemprop="sameAs">github.com/alirezab7394</a>
             </p>
             <p>
-                GitHub: <a href="https://github.com/alirezab7394" itemprop="sameAs">https://github.com/alirezab7394</a>
-                | Portfolio: <a href="https://alireza-bagheri.top" itemprop="url">https://alireza-bagheri.top</a>
+                <a href="https://alireza-bagheri.top" itemprop="url">alireza-bagheri.top</a>
             </p>
         </address>
     </header>
@@ -279,197 +356,176 @@
         <section id="summary" aria-labelledby="summary-heading">
             <h2 id="summary-heading">Summary</h2>
             <p class="summary" itemprop="description">
-                Senior Frontend Developer with 8+ years of experience building production web applications in React, Next.js, and TypeScript.
-                Has led teams of 3–5 engineers and delivered up to 40% faster load times through modernization of legacy codebases.
-                Independent author of Javi English (AI EdTech SaaS), AzarTime (e-commerce), and NextTarget (gym coaching platform).
-                Core strengths: component architecture, Core Web Vitals, WCAG accessibility, and Agile delivery.
+                Senior Frontend Engineer with 8+ years building fast, accessible React and Next.js products, including roles as
+                Frontend Lead leading teams of 3–5 engineers for companies in the UAE, Finland, Canada, Azerbaijan and the
+                US. Track record of measurable performance wins: 30% faster load time (WordPress to Next.js), 40% smaller
+                JavaScript bundle (jQuery to React) and 50% better FCP/LCP (client rendering to Next.js SSR). Also designs
+                and ships full-stack products end to end with Next.js, NestJS, Prisma, PostgreSQL and Redis, including
+                Dadpad Yar, a Persian legal assistant with cited RAG answers, specialized task agents, and document drafting. M.Sc. in Artificial Intelligence; professional working English.
             </p>
         </section>
 
         <section id="skills" class="skills" aria-labelledby="skills-heading">
             <h2 id="skills-heading">Skills</h2>
-            <p><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript, React Native, Expo, HTML5, CSS3</p>
-            <p><strong>State and data:</strong> Redux, Zustand, Jotai, React Query, Context API</p>
-            <p><strong>UI:</strong> Tailwind CSS, Shadcn/UI, Material UI, Framer Motion</p>
-            <p><strong>Backend:</strong> NestJS, Node.js, Prisma, PostgreSQL, Redis, MongoDB, REST APIs</p>
-            <p><strong>Testing:</strong> Jest, Vitest, React Testing Library, Cypress</p>
-            <p><strong>Tooling:</strong> Webpack, Vite, Turbopack, Git, GitHub Actions, CI/CD, Vercel, AWS S3</p>
-            <p><strong>Practices:</strong> Agile, Scrum, code review, pair programming, test-driven development, WCAG, Core Web Vitals</p>
-            <p><strong>Languages:</strong> English, Persian (Farsi)</p>
+            <p><strong>Frontend:</strong> React.js, Next.js (SSR/SSG, App Router), TypeScript, JavaScript (ES6+), HTML5, CSS3/SCSS, Tailwind CSS, Material UI, shadcn/ui, Framer Motion</p>
+            <p><strong>State &amp; data:</strong> Redux, Zustand, TanStack/React Query, REST APIs</p>
+            <p><strong>Quality:</strong> Jest, Vitest, React Testing Library, Cypress, Core Web Vitals and web performance, WCAG accessibility, i18n/RTL</p>
+            <p><strong>Full-stack &amp; tooling:</strong> Node.js, NestJS, Prisma, PostgreSQL, pgvector, Redis, MongoDB, MinIO/S3, NextAuth, TipTap, Zarinpal, OpenAI API, React Native/Expo, Docker, npm workspaces, Turborepo, Webpack, Git, CI/CD</p>
+            <p><strong>Leadership:</strong> Team leadership (up to 5 engineers), code review, mentoring, Agile/Scrum delivery</p>
+            <p><strong>AI &amp; Tools:</strong> OpenAI API / LLM integration, embeddings, prompt engineering, retrieval-augmented generation (RAG) and vector search, specialized agents, machine learning, Cursor, GitHub Copilot, Claude</p>
         </section>
 
         <section id="experience" aria-labelledby="experience-heading">
             <h2 id="experience-heading">Experience</h2>
 
             <article class="job">
-                <h3>Frontend Lead | Skedpal</h3>
+                <h3>Full-Stack Engineer | Dadpad Yar</h3>
                 <p class="meta">
-                    Company: Skedpal
-                    | Location: UAE
-                    | Dates: <time datetime="2021-01">January 2021</time> – Present
-                    | Website: <a href="https://skedpal.com">https://skedpal.com</a>
+                    Product: Dadpad Yar
+                    | Location: Iran
+                    | Dates: <time datetime="2026-11">November 2026</time> – Present
+                    | Website: <a href="https://dadpadai.ir">https://dadpadai.ir</a>
                 </p>
                 <ul>
-                    <li>Lead a team of 3 engineers on an AI-powered calendar product used by 10,000+ users.</li>
-                    <li>Migrated the marketing site from WordPress to Next.js, reducing load time by 30% and improving Core Web Vitals.</li>
-                    <li>Replaced a jQuery frontend with React and reduced JavaScript bundle size by 40%.</li>
-                    <li>Shipped a WCAG-compliant dark mode and a custom natural-language date parser.</li>
-                    <li>Own code review, mentoring, and Agile sprint delivery.</li>
+                    <li>Designed and shipped Dadpad Yar, a Persian legal research assistant that streams cited answers from a laws and judicial-rulings corpus.</li>
+                    <li>Built retrieval-augmented generation with OpenAI embeddings, PostgreSQL pgvector search, source citations, and chat modes for analysis, deep research, and rulings.</li>
+                    <li>Delivered matters, document review, contract drafting, court pleadings, and specialized task agents, with TipTap-editable drafts and Word export.</li>
+                    <li>Implemented phone OTP, Google sign-in, Zarinpal subscriptions, per-product quotas, MinIO file storage, and an admin console for corpus, agents, plans, and payments.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> Next.js 16, NestJS, TypeScript, Prisma, PostgreSQL, pgvector, Redis, MinIO, OpenAI embeddings, NextAuth, TipTap, Zarinpal, Tailwind CSS, shadcn/ui</p>
             </article>
 
             <article class="job">
-                <h3>Frontend Developer | TechClass</h3>
+                <h3>Frontend Lead | Tempus</h3>
                 <p class="meta">
-                    Company: TechClass
+                    Company: Tempus
+                    | Location: Dubai, UAE
+                    | Dates: <time datetime="2021-09">September 2021</time> – <time datetime="2026-09">September 2026</time>
+                </p>
+                <ul>
+                    <li>Led a team of 3 frontend engineers on an AI-powered calendar product used by 10,000+ users.</li>
+                    <li>Migrated the marketing site from WordPress to Next.js, reducing load time by 30% and improving Core Web Vitals.</li>
+                    <li>Replaced a legacy jQuery frontend with React, reducing JavaScript bundle size by 40%.</li>
+                    <li>Shipped a WCAG-compliant dark mode and built a custom natural-language date parser (NLP package).</li>
+                    <li>Owned code review, mentoring and Agile sprint delivery.</li>
+                </ul>
+                <p class="tech-stack"><strong>Tech:</strong> React, Next.js, TypeScript, JavaScript, SCSS, Tailwind CSS, Yarn Workspaces</p>
+            </article>
+
+            <article class="job">
+                <h3>Frontend Developer | TechClass Ltd.</h3>
+                <p class="meta">
+                    Company: TechClass Ltd.
                     | Location: Finland
                     | Dates: <time datetime="2021-04">April 2021</time> – <time datetime="2021-07">July 2021</time>
-                    | Website: <a href="https://techclass.com">https://techclass.com</a>
                 </p>
                 <ul>
                     <li>Converted a client-rendered landing page to Next.js server-side rendering, improving FCP and LCP by 50%.</li>
-                    <li>Implemented on-page SEO that improved organic search visibility.</li>
+                    <li>Moved part of the company's application to Next.js and implemented on-page SEO that improved organic search visibility.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> Next.js, TypeScript, SCSS, Jest, Redux</p>
             </article>
 
             <article class="job">
                 <h3>React Developer | Dopely</h3>
                 <p class="meta">
                     Company: Dopely
-                    | Location: Canada
                     | Dates: <time datetime="2020-09">September 2020</time> – <time datetime="2021-03">March 2021</time>
-                    | Website: <a href="https://colors.dopely.top">https://colors.dopely.top</a>
                 </p>
                 <ul>
-                    <li>Optimized server-side rendering and code splitting, reducing page load time by 30%.</li>
-                    <li>Built Canvas-based color tools for a design platform with 50,000+ monthly users.</li>
+                    <li>Optimized server-side rendering and code splitting, cutting page load time by 30%.</li>
+                    <li>Built Canvas-based color tools for a design platform with 50,000+ monthly users, plus a responsive infinite scroller and other interactive features.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> React, TypeScript, CSS</p>
             </article>
 
             <article class="job">
-                <h3>Frontend Lead | Cowsel (Markabu)</h3>
+                <h3>Frontend Lead | Cowsel</h3>
                 <p class="meta">
-                    Company: Cowsel (Markabu)
-                    | Location: Azerbaijan
-                    | Dates: <time datetime="2019-10">October 2019</time> – <time datetime="2020-08">August 2020</time>
-                    | Website: <a href="https://markabu.com">https://markabu.com</a>
+                    Company: Cowsel
+                    | Dates: <time datetime="2019-02">February 2019</time> – <time datetime="2021-04">April 2021</time>
                 </p>
                 <ul>
-                    <li>Led a team of 5 developers building an ERP and e-commerce platform in React.</li>
-                    <li>Designed reusable form-builder and calendar components used across client operations.</li>
-                    <li>Launched an international storefront with Next.js SSR and i18n.</li>
-                    <li>Improved client operational efficiency by 35%.</li>
+                    <li>Led a team of 5 developers building an ERP and e-commerce platform in React, improving client operational efficiency by 35%.</li>
+                    <li>Designed reusable form-builder and custom reservation-calendar components used across client operations.</li>
+                    <li>Launched an international storefront with Next.js SSR and i18n; managed the team's transition to remote work during the pandemic.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> React, Next.js, TypeScript, Redux, Material UI, SCSS, i18n</p>
             </article>
 
             <article class="job">
                 <h3>React Developer | Opeqe</h3>
                 <p class="meta">
                     Company: Opeqe
-                    | Location: United States (Remote)
-                    | Dates: <time datetime="2019-01">January 2019</time> – <time datetime="2019-09">September 2019</time>
+                    | Dates: <time datetime="2019-01">January 2019</time> – <time datetime="2019-02">February 2019</time>
                 </p>
                 <ul>
-                    <li>Built 20+ reusable UI components using atomic design.</li>
-                    <li>Created responsive HTML email templates tested across major clients.</li>
+                    <li>Built 20+ reusable UI components following atomic design principles.</li>
+                    <li>Created responsive HTML email templates tested across major email clients.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> React, JavaScript, HTML</p>
             </article>
 
             <article class="job">
-                <h3>Full-Stack Developer | Setorg Andishe</h3>
+                <h3>Full-Stack Developer (Contract) | Setorg Andishe</h3>
                 <p class="meta">
                     Company: Setorg Andishe
-                    | Employment type: Contract
                     | Dates: <time datetime="2018-11">November 2018</time> – <time datetime="2018-12">December 2018</time>
                 </p>
                 <ul>
-                    <li>Delivered a government project with a React frontend and a Java Spring backend.</li>
+                    <li>Delivered a government web project with a React frontend and a Java Spring backend.</li>
                 </ul>
+                <p class="tech-stack"><strong>Tech:</strong> React, Java (Spring), JavaScript, GeoServer</p>
+            </article>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects (solo developer, live in production)</h2>
+
+            <article class="project">
+                <h3>Javi English – AI IELTS learning platform · javienglish.com</h3>
+                <ul>
+                    <li>Multi-role SaaS for students, teachers, parents and schools with 25+ IELTS question types, OpenAI scoring and tutoring, school multi-tenancy, subscriptions and i18n/RTL (English, Persian, Arabic, Turkish).</li>
+                </ul>
+                <p class="tech-stack">
+                    <strong>Tech:</strong> Next.js, NestJS, TypeScript, Prisma, PostgreSQL, Redis, OpenAI, Socket.IO, Tailwind CSS
+                </p>
+            </article>
+
+            <article class="project">
+                <h3>AzarTime – watch e-commerce platform · azartime.com</h3>
+                <ul>
+                    <li>Full-stack RTL store with customer and admin portals: catalog, cart, checkout, payments, OTP and Google sign-in, role-based admin tools, coupons, campaigns and a blog CMS.</li>
+                </ul>
+                <p class="tech-stack">
+                    <strong>Tech:</strong> Next.js, React, TypeScript, Prisma, PostgreSQL, Tailwind CSS, Docker
+                </p>
+            </article>
+
+            <article class="project">
+                <h3>NextTarget – gym coaching platform · next-target.ir</h3>
+                <ul>
+                    <li>Coaching platform with four role-based dashboards on a NestJS API, program builder and workout player, AI progress reports, subscriptions and an Expo React Native app with offline cache.</li>
+                </ul>
+                <p class="tech-stack">
+                    <strong>Tech:</strong> Next.js, NestJS, React Native/Expo, TypeScript, Turborepo, Prisma, PostgreSQL, Redis
+                </p>
             </article>
         </section>
 
         <section id="education" aria-labelledby="education-heading">
             <h2 id="education-heading">Education</h2>
             <p class="edu-item">
-                Degree: M.Sc. Artificial Intelligence
-                | Institution: University of Tabriz
-                | Dates: <time datetime="2017">2017</time> – <time datetime="2020">2020</time>
+                M.Sc., Artificial Intelligence – University of Tabriz, 2019 – 2021
             </p>
             <p class="edu-item">
-                Degree: B.Sc. Software Engineering
-                | Institution: University of Bonab
-                | Dates: <time datetime="2013">2013</time> – <time datetime="2017">2017</time>
+                B.Sc., Computer Software Engineering – University of Bonab, 2013 – 2018
             </p>
         </section>
 
-        <section id="projects" aria-labelledby="projects-heading">
-            <h2 id="projects-heading">Projects</h2>
-
-            <article class="project">
-                <h3>NextTarget | Gym Coaching Platform</h3>
-                <p class="meta">
-                    Role: Solo Developer
-                    | Dates: <time datetime="2026">2026</time>
-                    | Status: Production
-                    | Website: <a href="https://next-target.ir">https://next-target.ir</a>
-                </p>
-                <p class="project-desc">
-                    Farsi-first RTL coaching platform for clients, coaches, supervisors, and admins. Covers workout programming, health tracking, and AI progress analysis.
-                </p>
-                <ul>
-                    <li>Built four role-based dashboards with RBAC on a NestJS API.</li>
-                    <li>Implemented an interactive SVG muscle-anatomy map, program builder, and workout player with rest timer.</li>
-                    <li>Added health intake, diet and medication plans, Zarinpal subscriptions, SMS.ir OTP, and QR session check-in.</li>
-                    <li>Shipped AI progress reports in Farsi and an Expo React Native app with offline cache.</li>
-                </ul>
-                <p class="tech-stack">
-                    <strong>Tech stack:</strong> Next.js, NestJS, React Native, Expo, TypeScript, Turborepo, Prisma, PostgreSQL, Redis, BullMQ, Tailwind CSS, Shadcn/UI, Zod, OpenAI, AWS S3, MinIO, Zarinpal, SMS.ir
-                </p>
-            </article>
-
-            <article class="project">
-                <h3>Javi English | AI IELTS Learning Platform</h3>
-                <p class="meta">
-                    Role: Solo Developer
-                    | Dates: <time datetime="2025">2025</time>
-                    | Status: Production
-                    | Website: <a href="https://javienglish.com">https://javienglish.com</a>
-                </p>
-                <p class="project-desc">
-                    Multi-sided IELTS and English learning SaaS for students, teachers, parents, and schools.
-                </p>
-                <ul>
-                    <li>Built 25+ IELTS question types across Listening, Reading, Writing, and Speaking.</li>
-                    <li>Implemented multi-role RBAC, school multi-tenancy, and OpenAI scoring and tutoring.</li>
-                    <li>Migrated the domain API to a NestJS monorepo and added Zarinpal billing, subscriptions, and referrals.</li>
-                    <li>Delivered i18n and RTL (English, Persian, Arabic, Turkish), Socket.IO chat, and FastAPI/Whisper voice assessment.</li>
-                </ul>
-                <p class="tech-stack">
-                    <strong>Tech stack:</strong> Next.js, NestJS, React, TypeScript, Turborepo, Prisma, PostgreSQL, Redis, NextAuth, OpenAI, AWS S3, Socket.IO, next-intl, Tailwind CSS, Shadcn/UI, FastAPI, Whisper
-                </p>
-            </article>
-
-            <article class="project">
-                <h3>AzarTime | Watch E-Commerce Platform</h3>
-                <p class="meta">
-                    Role: Solo Developer
-                    | Dates: <time datetime="2025">2025</time> – <time datetime="2026">2026</time>
-                    | Status: Production
-                    | Website: <a href="https://azartime.com">https://azartime.com</a>
-                </p>
-                <p class="project-desc">
-                    Full-stack Persian RTL luxury watch store with admin and customer portals.
-                </p>
-                <ul>
-                    <li>Built catalog, cart, checkout, gift/bundle orders, and ZarinPal payments.</li>
-                    <li>Implemented SMS.ir OTP, Google OAuth, and staff/admin RBAC.</li>
-                    <li>Delivered admin tools for products, campaigns, coupons, orders, and a blog CMS.</li>
-                    <li>Added S3 uploads, Torob product feed, Shamsi dates, and abandoned-cart jobs.</li>
-                </ul>
-                <p class="tech-stack">
-                    <strong>Tech stack:</strong> Next.js, React, TypeScript, Prisma, PostgreSQL, Tailwind CSS, Shadcn/UI, Zod, AWS S3, MinIO, ZarinPal, SMS.ir, Framer Motion, Docker
-                </p>
-            </article>
+        <section id="languages" aria-labelledby="languages-heading">
+            <h2 id="languages-heading">Languages</h2>
+            <p>English – professional working proficiency · Persian – native</p>
         </section>
     </main>
 </body>

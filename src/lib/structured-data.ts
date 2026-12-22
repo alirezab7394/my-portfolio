@@ -26,13 +26,13 @@ export const personStructuredData = {
     ],
     worksFor: {
         "@type": "Organization",
-        name: "Skedpal",
-        url: "https://app.skedpal.com"
+        name: "Dadpad Yar",
+        url: "https://dadpadai.ir"
     },
     knowsAbout: [
         "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "SCSS",
         "Context", "Recoil", "Redux", "Material UI", "Tailwind", "Shadcn",
-        "Prisma", "Firebase", "Firestore", "MongoDB", "Git", "Jest", "Enzyme", "Vitest", "Storybook"
+        "Prisma", "PostgreSQL", "pgvector", "Redis", "RAG", "OpenAI", "NextAuth", "TipTap", "NestJS", "MongoDB", "Git", "Jest", "Vitest"
     ],
     sameAs: [
         "https://www.linkedin.com/in/alireza-bagheri-a6aaa681/",
@@ -53,6 +53,12 @@ export const personStructuredData = {
         }
     ],
     workExample: [
+        {
+            "@type": "CreativeWork",
+            name: "Dadpad Yar",
+            description: "Persian legal research assistant with cited RAG answers, specialized task agents, drafting jobs, and subscriptions",
+            url: "https://dadpadai.ir"
+        },
         {
             "@type": "CreativeWork",
             name: "Skedpal Calendar Application",

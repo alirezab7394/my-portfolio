@@ -12,6 +12,8 @@ export const baseMetadata = {
         "TypeScript Developer",
         "JavaScript Developer",
         "Frontend Lead",
+        "Dadpad Yar",
+        "Tempus",
         "Skedpal",
         "Cowsel",
         "Dopely",
@@ -42,11 +44,11 @@ export const baseMetadata = {
     languages: ["English", "Persian"],
     skills: [
         "React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Framer Motion",
-        "NestJS", "Prisma", "PostgreSQL", "Redis", "Jest", "Vitest", "Cypress",
+        "NestJS", "Prisma", "PostgreSQL", "pgvector", "Redis", "RAG", "OpenAI", "NextAuth", "TipTap", "Jest", "Vitest", "Cypress",
         "Redux", "Shadcn", "MongoDB", "Git", "Storybook"
     ],
     companies: [
-        "Skedpal", "TechClass", "Dopely", "Cowsel", "Azar Amin Azerbaijan", "Opeqe", "Setorg Andishe Iranian"
+        "Dadpad Yar", "Tempus", "Skedpal", "TechClass", "Dopely", "Cowsel", "Azar Amin Azerbaijan", "Opeqe", "Setorg Andishe Iranian"
     ],
     education: [
         "M.Sc. in Artificial Intelligence - Tabriz University",
@@ -186,8 +188,8 @@ export const personStructuredData = {
     ],
     worksFor: {
         "@type": "Organization",
-        name: "Skedpal",
-        url: "https://app.skedpal.com"
+        name: "Dadpad Yar",
+        url: "https://dadpadai.ir"
     },
     alumniOf: [
         {

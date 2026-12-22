@@ -4,17 +4,25 @@ export const LINKS = {
   email: "alireza7394@gmail.com",
   github: "https://github.com/alirezab7394",
   linkedin: "https://www.linkedin.com/in/alireza-bagheri-a6aaa681/",
-  resume: "/resume.html",
+  resume: "/Alireza_Bagheri_Senior_Frontend_Engineer_Resume.pdf",
+  resumeHtml: "/resume.html",
 } as const;
 
 export const STATS: Stat[] = [
   { id: "years", value: 8, suffix: "+" },
-  { id: "projects", value: 10, suffix: "+" },
+  { id: "projects", value: 11, suffix: "+" },
   { id: "performance", value: 40, suffix: "%" },
   { id: "countries", value: 5, suffix: "" },
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: "dadpad",
+    url: "https://dadpadai.ir",
+    domain: "dadpadai.ir",
+    accent: "#45655d",
+    stack: ["Next.js 16", "NestJS", "TypeScript", "Prisma", "PostgreSQL", "pgvector", "Redis", "RAG", "OpenAI", "MinIO", "NextAuth", "TipTap", "Zarinpal", "Tailwind CSS"],
+  },
   {
     id: "javi",
     url: "https://javienglish.com",
@@ -60,10 +68,11 @@ export const PROJECTS: Project[] = [
 ];
 
 export const EXPERIENCE: ExperienceEntry[] = [
-  { id: "skedpal", company: "SkedPal", start: 2021, end: null, url: "https://skedpal.com", stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "NLP"] },
+  { id: "dadpad", company: "Dadpad Yar", start: 2026, end: null, url: "https://dadpadai.ir", stack: ["Next.js", "NestJS", "pgvector", "RAG", "Prisma", "Redis", "TipTap", "NextAuth"] },
+  { id: "skedpal", company: "Tempus", start: 2021, end: 2026, url: "https://skedpal.com", stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "NLP"] },
   { id: "techclass", company: "TechClass", start: 2021, end: 2021, url: "https://techclass.com", stack: ["Next.js", "SSR", "SEO"] },
   { id: "dopely", company: "Dopely", start: 2020, end: 2021, url: "https://colors.dopely.top/", stack: ["React", "SSR", "Canvas"] },
-  { id: "cowsel", company: "Cowsel", start: 2019, end: 2020, url: "https://markabu.com", stack: ["React", "Next.js", "i18n", "ERP"] },
+  { id: "cowsel", company: "Cowsel", start: 2019, end: 2021, url: "https://markabu.com", stack: ["React", "Next.js", "i18n", "ERP"] },
   { id: "opeqe", company: "Opeqe", start: 2019, end: 2019, stack: ["React", "Atomic design"] },
   { id: "setorg", company: "Setorg Andishe", start: 2018, end: 2018, stack: ["React", "Java Spring"] },
 ];
@@ -73,14 +82,16 @@ export const CAREER_START = 2018;
 export const CAREER_END = 2026;
 
 export const SKILLS: Skill[] = [
-  { id: "react", label: "React", ring: 0, projects: ["javi", "azartime", "skedpal", "dopely", "cowsel"] },
-  { id: "nextjs", label: "Next.js", ring: 1, projects: ["javi", "azartime", "nexttarget", "skedpal", "cowsel"] },
-  { id: "typescript", label: "TypeScript", ring: 0, projects: ["javi", "azartime", "skedpal", "cowsel"] },
-  { id: "tailwind", label: "Tailwind CSS", ring: 1, projects: ["javi", "azartime", "skedpal"] },
+  { id: "react", label: "React", ring: 0, projects: ["dadpad", "javi", "azartime", "skedpal", "dopely", "cowsel"] },
+  { id: "nextjs", label: "Next.js", ring: 1, projects: ["dadpad", "javi", "azartime", "nexttarget", "skedpal", "cowsel"] },
+  { id: "typescript", label: "TypeScript", ring: 0, projects: ["dadpad", "javi", "azartime", "skedpal", "cowsel"] },
+  { id: "tailwind", label: "Tailwind CSS", ring: 1, projects: ["dadpad", "javi", "azartime", "skedpal"] },
   { id: "framer", label: "Framer Motion", ring: 0, projects: [] },
-  { id: "nestjs", label: "NestJS", ring: 1, projects: ["javi", "nexttarget"] },
-  { id: "prisma", label: "Prisma", ring: 0, projects: ["javi", "azartime", "nexttarget"] },
-  { id: "postgresql", label: "PostgreSQL", ring: 1, projects: ["javi", "azartime", "nexttarget"] },
-  { id: "redis", label: "Redis", ring: 0, projects: ["javi"] },
+  { id: "nestjs", label: "NestJS", ring: 1, projects: ["dadpad", "javi", "nexttarget"] },
+  { id: "prisma", label: "Prisma", ring: 0, projects: ["dadpad", "javi", "azartime", "nexttarget"] },
+  { id: "postgresql", label: "PostgreSQL", ring: 1, projects: ["dadpad", "javi", "azartime", "nexttarget"] },
+  { id: "redis", label: "Redis", ring: 0, projects: ["dadpad", "javi"] },
+  { id: "rag", label: "RAG", ring: 1, projects: ["dadpad", "javi"] },
+  { id: "pgvector", label: "pgvector", ring: 0, projects: ["dadpad"] },
   { id: "testing", label: "Jest · Vitest · Cypress", ring: 1, projects: [] },
 ];

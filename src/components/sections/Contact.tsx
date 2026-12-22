@@ -25,9 +25,9 @@ export default function Contact() {
   };
 
   const links = [
-    { label: t("github"), href: LINKS.github, external: true },
-    { label: t("linkedin"), href: LINKS.linkedin, external: true },
-    { label: t("resume"), href: LINKS.resume, external: true },
+    { label: t("github"), href: LINKS.github, external: true, download: false },
+    { label: t("linkedin"), href: LINKS.linkedin, external: true, download: false },
+    { label: t("resume"), href: LINKS.resume, external: false, download: true },
   ];
 
   return (
@@ -78,12 +78,13 @@ export default function Contact() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    target={link.external ? "_blank" : undefined}
+                    rel={link.external ? "noopener noreferrer" : undefined}
+                    download={link.download ? "Alireza_Bagheri_Senior_Frontend_Engineer_Resume.pdf" : undefined}
                     data-cursor="hand"
                     className="block rounded-full border border-ivory/20 px-5 py-2.5 text-sm text-ivory/85 transition-colors hover:border-turq hover:text-turq"
                   >
-                    {link.label} <span aria-hidden="true">↗</span>
+                    {link.label} <span aria-hidden="true">{link.download ? "↓" : "↗"}</span>
                   </a>
                 </li>
               ))}

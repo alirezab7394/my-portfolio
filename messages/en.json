@@ -46,7 +46,7 @@
             "firstName": "Alireza",
             "lastName": "Bagheri",
             "eyebrow": "Senior Frontend Developer",
-            "intro": "Eight years engineering fast, precise interfaces in React, Next.js and TypeScript — from AI calendars to luxury commerce.",
+            "intro": "Eight years engineering fast, precise interfaces in React, Next.js and TypeScript — from AI calendars and legal research to luxury commerce.",
             "cta": "Wind the crown",
             "ctaHint": "Scroll to begin",
             "localTime": "Your local time",
@@ -59,8 +59,8 @@
             "titleB": "precision engineering.",
             "body": "I build interfaces the way a watchmaker builds a movement: every part sized, finished and tuned to work with the rest. I lead frontend teams, move legacy stacks to React and Next.js, and ship products people use every day — across five countries, mostly remote.",
             "points": [
-                "Frontend lead at SkedPal since 2021",
-                "Solo-built Javi English, AzarTime and NextTarget end to end",
+                "Building Dadpad Yar, a cited Persian legal assistant, after leading frontend at Tempus",
+                "Solo-built Javi English, AzarTime, NextTarget and Dadpad Yar end to end",
                 "Bilingual product thinking — English and Persian, LTR and RTL"
             ],
             "statsLabel": "At a glance",
@@ -74,16 +74,27 @@
         "Experience": {
             "eyebrow": "III — Chronograph",
             "title": "Every role, a complication.",
-            "subtitle": "Six companies, timed to the year. Each one added a mechanism I still use.",
+            "subtitle": "Seven roles, timed to the year. Each one added a mechanism I still use.",
             "present": "Present",
             "current": "Current",
             "items": {
+                "dadpad": {
+                    "role": "Full-Stack Engineer",
+                    "location": "Iran",
+                    "summary": "Persian legal assistant with cited RAG answers",
+                    "points": [
+                        "Shipped Dadpad Yar: streamed Persian answers with source citations from a laws and rulings corpus",
+                        "Built RAG with embeddings, pgvector search, and analysis, research and rulings chat modes",
+                        "Added matters, document review, contract and pleading drafts, specialized task agents, and Word export",
+                        "Phone OTP, Google sign-in, Zarinpal billing, quotas and an admin console for corpus and agents"
+                    ]
+                },
                 "skedpal": {
                     "role": "Frontend Lead",
-                    "location": "UAE · Remote",
+                    "location": "Dubai, UAE · Remote",
                     "summary": "AI calendar app with 10k+ users",
                     "points": [
-                        "Lead a team of 3 on an AI scheduling app used by 10,000+ people",
+                        "Led a team of 3 on an AI scheduling app used by 10,000+ people",
                         "Migrated WordPress to Next.js — 30% faster loads and better Core Web Vitals",
                         "Led the jQuery → React rewrite with a 40% smaller bundle",
                         "WCAG-compliant dark mode and a custom NLP date parser"
@@ -140,7 +151,7 @@
         "Projects": {
             "eyebrow": "IV — The Strap",
             "title": "Selected work",
-            "subtitle": "Six products, each a link in the strap. Hover to inspect the movement, open one for the full case study.",
+            "subtitle": "Seven products, each a link in the strap. Hover to inspect the movement, open one for the full case study.",
             "hint": "Keep scrolling to move along the strap",
             "open": "Open case study: {title}",
             "openShort": "Case study",
@@ -151,6 +162,37 @@
             "endBody": "Have a product that needs this level of finish?",
             "endCta": "Start a conversation",
             "items": {
+                "dadpad": {
+                    "title": "Dadpad Yar",
+                    "category": "Persian legal assistant",
+                    "year": "2026",
+                    "role": "Solo developer",
+                    "description": "RTL legal research product for Iranian law — cited chat, matters, document review, contract and pleading drafts, subscriptions and an admin corpus console.",
+                    "metrics": [
+                        {
+                            "value": "RAG",
+                            "label": "Cited answers"
+                        },
+                        {
+                            "value": "RTL",
+                            "label": "Persian-first"
+                        },
+                        {
+                            "value": "DOCX",
+                            "label": "Editable drafts"
+                        }
+                    ],
+                    "features": [
+                        "Streamed Persian answers with source citations",
+                        "RAG over laws and judicial rulings with pgvector",
+                        "Chat modes for analysis, deep research and rulings",
+                        "Matters, document review, contracts and pleadings",
+                        "Specialized task agents with their own sources",
+                        "Editable drafts with Word export",
+                        "OTP and Google sign-in, Zarinpal plans and quotas",
+                        "Admin tools for corpus, agents, users, plans and payments"
+                    ]
+                },
                 "javi": {
                     "title": "Javi English",
                     "category": "AI IELTS platform",
@@ -213,7 +255,7 @@
                 "skedpal": {
                     "title": "SkedPal",
                     "category": "AI calendar app",
-                    "year": "2021–now",
+                    "year": "2021–26",
                     "role": "Frontend lead",
                     "description": "AI-driven scheduling that turns tasks into a realistic calendar for 10,000+ users worldwide.",
                     "metrics": [
@@ -344,9 +386,11 @@
                 "tailwind": "Design systems as utilities: fast, consistent and RTL-aware.",
                 "framer": "Micro-interactions and shared-element transitions — like the ones on this page.",
                 "nestjs": "Modular APIs with RBAC and a monorepo domain layer.",
-                "prisma": "Type-safe data models and migrations across three production apps.",
-                "postgresql": "The relational backbone for subscriptions, orders and learning data.",
+                "prisma": "Type-safe data models and migrations across four production apps.",
+                "postgresql": "The relational backbone for subscriptions, orders, learning data and legal corpora.",
                 "redis": "Caching, rate limits and real-time presence.",
+                "rag": "Retrieval-augmented answers with citations — laws, rulings and uploaded case files.",
+                "pgvector": "Embedding search in PostgreSQL for corpus chunks and matter files.",
                 "testing": "Jest, Vitest and Cypress — unit to end-to-end, so refactors stay safe."
             }
         },
@@ -360,7 +404,7 @@
             "links": "Elsewhere",
             "github": "GitHub",
             "linkedin": "LinkedIn",
-            "resume": "Résumé",
+            "resume": "Download CV",
             "form": "Contact form",
             "footer": "Time, Engineered.",
             "rights": "© {year} Alireza Bagheri",
