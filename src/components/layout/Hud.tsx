@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/navigation";
 import { useNow } from "@/hooks/use-now";
 import { CHAPTERS, formatChapterTime } from "@/lib/watch/chapters";
 import { formatNumber, scrollToSection } from "@/lib/watch/navigation";
@@ -56,6 +57,12 @@ export default function Hud() {
         </div>
 
         <div className="pointer-events-auto flex items-center gap-2">
+          <Link
+            href="/"
+            className="flex h-11 items-center rounded-full border border-ivory/15 px-3 font-mono text-[10px] uppercase tracking-[0.18em] text-ivory/80 transition-colors hover:border-brass hover:text-ivory sm:px-4 sm:tracking-[0.25em]"
+          >
+            {t("simpleView")}
+          </Link>
           <button
             type="button"
             onClick={() => setSound(!soundOn)}

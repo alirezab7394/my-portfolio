@@ -185,7 +185,7 @@ const KNOWLEDGE_CHUNKS: RagChunk[] = [
     id: "p-javi",
     kind: "project",
     title: "Javi English IELTS SaaS",
-    url: "https://javienglish.com",
+    url: "https://app.javienglish.com/",
     text: "Alireza solo project. Multi-tenant IELTS SaaS. Next.js NestJS OpenAI scoring, Whisper FastAPI, Socket.IO, i18n RTL, Zarinpal billing. Strong AI-in-production story.",
   },
   {

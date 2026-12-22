@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
         destination: '/en',
         permanent: true,
       },
+      {
+        source: '/:locale/simple',
+        destination: '/:locale',
+        permanent: true,
+      },
     ];
   },
 };

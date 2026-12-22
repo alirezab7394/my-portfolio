@@ -197,6 +197,68 @@ html:has(.te-root) body {
   color: var(--color-ivory);
 }
 
+html:has(.simple-root) {
+  background: #f6f4ef;
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+html:has(.simple-root) body {
+  background: #f6f4ef;
+  color: #1b1a17;
+}
+
+.simple-root {
+  font-family: var(--font-source-sans), var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
+}
+
+.simple-root .simple-title {
+  font-family: var(--font-source-sans), var(--font-vazirmatn), ui-sans-serif, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+[dir="rtl"] .simple-root .simple-title {
+  font-family: var(--font-vazirmatn), sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.simple-root .simple-num {
+  font-family: var(--font-source-sans), var(--font-vazirmatn), ui-sans-serif, sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.simple-root :focus-visible {
+  outline: 2px solid #1a5f7a;
+  outline-offset: 3px;
+}
+
+.simple-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .simple-reveal {
+    transition: opacity 700ms ease, transform 700ms ease;
+  }
+
+  .simple-reveal[data-ready="true"]:not([data-visible="true"]) {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.simple-root) {
+    scroll-behavior: auto;
+  }
+}
+
 .te-root ::selection {
   background: var(--color-turq);
   color: var(--color-obsidian);

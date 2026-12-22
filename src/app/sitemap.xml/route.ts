@@ -4,6 +4,7 @@ const locales = ["en", "fa"] as const;
 
 const pages = [
   { path: "", changefreq: "monthly", priority: "1.0" },
+  { path: "/watch", changefreq: "monthly", priority: "0.8" },
   { path: "/contact", changefreq: "monthly", priority: "0.8" },
 ] as const;
 

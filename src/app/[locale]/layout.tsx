@@ -1,7 +1,7 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter_Tight, JetBrains_Mono, Noto_Naskh_Arabic, Vazirmatn } from "next/font/google";
+import { Instrument_Serif, Inter_Tight, JetBrains_Mono, Noto_Naskh_Arabic, Source_Sans_3, Vazirmatn } from "next/font/google";
 import {
   generateMetadata as generatePageMetadata,
   personStructuredData,
@@ -27,6 +27,13 @@ const interTight = Inter_Tight({
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const sourceSans = Source_Sans_3({
+  variable: "--font-source-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -56,8 +63,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export const viewport: Viewport = {
-  themeColor: "#07080A",
-  colorScheme: "dark",
+  themeColor: "#f6f4ef",
+  colorScheme: "light",
 };
 
 export default async function RootLayout({
@@ -69,7 +76,7 @@ export default async function RootLayout({
 }) {
   const { locale } = await params;
   const messages = await getMessages();
-  const fontVariables = [instrumentSerif, interTight, jetbrainsMono, vazirmatn, notoNaskh]
+  const fontVariables = [instrumentSerif, interTight, jetbrainsMono, sourceSans, vazirmatn, notoNaskh]
     .map((font) => font.variable)
     .join(" ");
 

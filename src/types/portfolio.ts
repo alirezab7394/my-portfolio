@@ -1,4 +1,4 @@
-export type ProjectId = "dadpad" | "javi" | "azartime" | "skedpal" | "nexttarget" | "cowsel" | "dopely";
+export type ProjectId = "dadpad" | "javi" | "azartime" | "skedpal" | "techclass" | "nexttarget" | "cowsel" | "dopely";
 
 export interface Project {
   id: ProjectId;

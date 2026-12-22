@@ -22,6 +22,7 @@
             "soundOff": "Sound off",
             "soundToggle": "Toggle tick sound",
             "language": "Switch to Persian",
+            "simpleView": "Simple view",
             "exploded": "Skeleton view",
             "explodedOn": "Skeleton view engaged",
             "explodedOff": "Movement reassembled"
@@ -280,6 +281,32 @@
                         "Code reviews, mentoring and Agile sprints"
                     ]
                 },
+                "techclass": {
+                    "title": "TechClass",
+                    "category": "Learning platform",
+                    "year": "2021",
+                    "role": "Frontend developer",
+                    "description": "Employee training and LMS product. I moved the frontend from CSR to SSR with Next.js and improved search visibility.",
+                    "metrics": [
+                        {
+                            "value": "50%",
+                            "label": "Better FCP/LCP"
+                        },
+                        {
+                            "value": "SSR",
+                            "label": "Next.js rendering"
+                        },
+                        {
+                            "value": "SEO",
+                            "label": "Search rankings"
+                        }
+                    ],
+                    "features": [
+                        "Moved CSR to SSR with Next.js",
+                        "50% better FCP and LCP",
+                        "SEO work that lifted search rankings"
+                    ]
+                },
                 "nexttarget": {
                     "title": "NextTarget",
                     "category": "Gym coaching platform",
@@ -410,6 +437,104 @@
             "rights": "© {year} Alireza Bagheri",
             "made": "Designed and engineered in Tabriz",
             "hint": "Press T for the skeleton view"
+        }
+    },
+    "Simple": {
+        "meta": {
+            "title": "Portfolio",
+            "description": "Alireza Bagheri, senior frontend developer. A readable portfolio of experience, projects, skills, and contact."
+        },
+        "skip": "Skip to content",
+        "navLabel": "Portfolio sections",
+        "menu": "Open menu",
+        "closeMenu": "Close menu",
+        "language": "Switch to Persian",
+        "watchVersion": "Watch version",
+        "simpleVersion": "Simple view",
+        "nav": {
+            "about": "About",
+            "experience": "Experience",
+            "projects": "Projects",
+            "skills": "Skills",
+            "education": "Education",
+            "contact": "Contact"
+        },
+        "hero": {
+            "eyebrow": "Senior Frontend Developer",
+            "name": "Alireza Bagheri",
+            "firstName": "Alireza",
+            "lastName": "Bagheri",
+            "title": "I build fast, clear products in React, Next.js, and TypeScript.",
+            "intro": "Eight years shipping production interfaces, leading frontend teams, and building full-stack products — from AI calendars and legal research to luxury commerce. Based in Tabriz, open to remote work.",
+            "projects": "View projects",
+            "resume": "Download CV",
+            "contact": "Contact me",
+            "location": "Tabriz, Iran · Open to remote",
+            "portraitAlt": "Portrait of Alireza Bagheri",
+            "scroll": "Scroll"
+        },
+        "about": {
+            "title": "About",
+            "lead": "I design and ship interfaces that stay fast, accessible, and easy to maintain.",
+            "body": "I lead frontend work, move older stacks to React and Next.js, and build products end to end when a project needs it. Recent work includes Dadpad Yar, a cited Persian legal assistant, and earlier leadership on SkedPal at Tempus. I work in English and Persian, including RTL layouts.",
+            "points": [
+                "Frontend leadership and hands-on delivery",
+                "Performance, accessibility, and SEO as defaults",
+                "Full-stack products with Next.js, NestJS, and PostgreSQL"
+            ]
+        },
+        "experience": {
+            "title": "Experience",
+            "lead": "Roles in order, with the work that mattered in each one.",
+            "present": "Present"
+        },
+        "projects": {
+            "title": "Projects",
+            "lead": "Selected products, with the problem, the stack, and a live link.",
+            "visit": "Visit site",
+            "stack": "Stack",
+            "role": "Role",
+            "year": "Year",
+            "coverAlt": "{title} landing page screenshot",
+            "offlineCoverAlt": "{title} project image"
+        },
+        "skills": {
+            "title": "Skills",
+            "lead": "Tools I use in production, grouped by the work they support.",
+            "groups": {
+                "frontend": "Frontend",
+                "backend": "Backend and data",
+                "quality": "Testing and quality"
+            }
+        },
+        "education": {
+            "title": "Education",
+            "lead": "Academic background in software engineering and artificial intelligence.",
+            "items": {
+                "msc": {
+                    "degree": "M.Sc. Artificial Intelligence",
+                    "school": "University of Tabriz",
+                    "years": "2019 – 2021"
+                },
+                "bsc": {
+                    "degree": "B.Sc. Computer Software Engineering",
+                    "school": "University of Bonab",
+                    "years": "2013 – 2018"
+                }
+            }
+        },
+        "contact": {
+            "title": "Contact",
+            "lead": "Open to senior frontend roles, team leadership, and freelance work.",
+            "email": "Email",
+            "github": "GitHub",
+            "linkedin": "LinkedIn",
+            "resume": "Download CV",
+            "formTitle": "Send a message"
+        },
+        "footer": {
+            "rights": "© {year} Alireza Bagheri",
+            "note": "Readable portfolio"
         }
     },
     "Index": {
