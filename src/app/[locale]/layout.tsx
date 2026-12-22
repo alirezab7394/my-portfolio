@@ -8,6 +8,7 @@ import {
   websiteStructuredData,
   portfolioStructuredData,
 } from "@/lib/metadata";
+import { locales } from "@/navigation";
 import "./globals.css";
 
 const instrumentSerif = Instrument_Serif({
@@ -54,7 +55,7 @@ const notoNaskh = Noto_Naskh_Arabic({
 });
 
 export function generateStaticParams() {
-  return [{ locale: "en" }, { locale: "fa" }];
+  return locales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

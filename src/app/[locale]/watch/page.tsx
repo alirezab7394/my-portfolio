@@ -19,7 +19,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       canonical: path,
       languages: {
         en: "/en/watch",
-        fa: "/fa/watch",
       },
     },
     openGraph: {

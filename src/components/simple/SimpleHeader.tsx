@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { Link, usePathname, useRouter } from "@/navigation";
+import { Link, locales, usePathname, useRouter } from "@/navigation";
 
 const SECTIONS = ["about", "experience", "projects", "skills", "education", "contact"] as const;
 
@@ -11,6 +11,7 @@ export default function SimpleHeader() {
   const t = useTranslations("Simple");
   const locale = useLocale();
   const nextLocale = locale === "en" ? "fa" : "en";
+  const canSwitchLanguage = locales.length > 1;
   const pathname = usePathname();
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -54,15 +55,17 @@ export default function SimpleHeader() {
           >
             {t("watchVersion")}
           </Link>
-          <button
-            type="button"
-            onClick={() => router.replace(pathname, { locale: nextLocale })}
-            lang={nextLocale}
-            aria-label={t("language")}
-            className="rounded-full border border-[#ddd6cb] px-3 py-2 text-sm text-[#1b1a17] transition-colors hover:border-[#1a5f7a] hover:text-[#1a5f7a]"
-          >
-            {nextLocale === "fa" ? "فا" : "EN"}
-          </button>
+          {canSwitchLanguage ? (
+            <button
+              type="button"
+              onClick={() => router.replace(pathname, { locale: nextLocale })}
+              lang={nextLocale}
+              aria-label={t("language")}
+              className="rounded-full border border-[#ddd6cb] px-3 py-2 text-sm text-[#1b1a17] transition-colors hover:border-[#1a5f7a] hover:text-[#1a5f7a]"
+            >
+              {nextLocale === "fa" ? "فا" : "EN"}
+            </button>
+          ) : null}
           <button
             type="button"
             className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#ddd6cb] text-[#1b1a17] lg:hidden"

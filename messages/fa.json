@@ -529,7 +529,9 @@
             "email": "ایمیل",
             "github": "گیت‌هاب",
             "linkedin": "لینکدین",
+            "linkedinValue": "مشاهده پروفایل",
             "resume": "دانلود رزومه",
+            "resumeLabel": "رزومه",
             "formTitle": "ارسال پیام"
         },
         "footer": {

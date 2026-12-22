@@ -86,13 +86,11 @@ export function generateMetadata(
             canonical: "/",
             languages: {
                 en: "/en",
-                fa: "/fa",
             },
         },
         openGraph: {
             type: "website",
             locale: locale === "fa" ? "fa_IR" : "en_US",
-            alternateLocale: locale === "fa" ? "en_US" : "fa_IR",
             url: baseMetadata.url,
             title,
             description,
@@ -230,7 +228,7 @@ export const websiteStructuredData = {
         "@type": "Person",
         name: baseMetadata.author
     },
-    inLanguage: ["en", "fa"],
+    inLanguage: ["en"],
     potentialAction: {
         "@type": "SearchAction",
         target: `${baseMetadata.url}/search?q={search_term_string}`,

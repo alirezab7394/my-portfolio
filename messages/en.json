@@ -529,7 +529,9 @@
             "email": "Email",
             "github": "GitHub",
             "linkedin": "LinkedIn",
+            "linkedinValue": "View profile",
             "resume": "Download CV",
+            "resumeLabel": "Resume",
             "formTitle": "Send a message"
         },
         "footer": {

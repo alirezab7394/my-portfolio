@@ -95,7 +95,7 @@ export const websiteStructuredData = {
         "@type": "Person",
         name: "Alireza Bagheri"
     },
-    inLanguage: ["en", "fa"],
+    inLanguage: ["en"],
     potentialAction: {
         "@type": "SearchAction",
         target: "https://www.alireza-bagheri.top/search?q={search_term_string}",

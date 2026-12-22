@@ -12,7 +12,7 @@ export default async function SimpleSkills() {
     <section id="skills" aria-labelledby="simple-skills-title" className="scroll-mt-28 bg-[#f6f4ef]">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8">
         <SimpleReveal>
-          <SimpleSectionHead index="04" title={t("title")} lead={t("lead")} titleId="simple-skills-title" />
+          <SimpleSectionHead title={t("title")} lead={t("lead")} titleId="simple-skills-title" />
           <div className="mt-12 grid gap-12 lg:grid-cols-3">
             {(Object.keys(SKILL_GROUPS) as Array<keyof typeof SKILL_GROUPS>).map((group) => (
               <div key={group}>

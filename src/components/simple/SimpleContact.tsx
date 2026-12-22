@@ -2,47 +2,64 @@ import { getTranslations } from "next-intl/server";
 import ContactForm from "@/components/forms/ContactForm";
 import { LINKS } from "@/lib/portfolio-data";
 import SimpleReveal from "./SimpleReveal";
+import SimpleSectionHead from "./SimpleSectionHead";
+
+const CONTACT_ROWS = [
+  {
+    key: "email",
+    href: `mailto:${LINKS.email}`,
+    value: LINKS.email,
+  },
+  {
+    key: "github",
+    href: LINKS.github,
+    value: "github.com/alirezab7394",
+    external: true,
+  },
+  {
+    key: "linkedin",
+    href: LINKS.linkedin,
+    valueKey: "linkedinValue",
+    external: true,
+  },
+  {
+    key: "resume",
+    labelKey: "resumeLabel",
+    href: LINKS.resume,
+    download: true,
+  },
+] as const;
 
 export default async function SimpleContact() {
   const t = await getTranslations("Simple.contact");
 
   return (
-    <section id="contact" aria-labelledby="simple-contact-title" className="scroll-mt-28 bg-[#1a5f7a] text-white">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:px-8 lg:grid-cols-2">
+    <section id="contact" aria-labelledby="simple-contact-title" className="scroll-mt-28 border-t border-[#e6e0d6] bg-[#f6f4ef]">
+      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8">
         <SimpleReveal>
-          <p className="simple-num text-sm text-[#d7eef5]">06</p>
-          <h2 id="simple-contact-title" className="simple-title mt-2 text-4xl md:text-5xl">
-            {t("title")}
-          </h2>
-          <p className="mt-4 max-w-xl text-lg leading-8 text-white/85">{t("lead")}</p>
-          <ul className="mt-8 space-y-4 text-base">
-            <li>
-              <span className="block text-sm text-white/70">{t("email")}</span>
-              <a href={`mailto:${LINKS.email}`} className="font-medium text-white hover:underline">
-                {LINKS.email}
-              </a>
-            </li>
-            <li>
-              <a href={LINKS.github} target="_blank" rel="noopener noreferrer" className="font-medium text-white hover:underline">
-                {t("github")}
-              </a>
-            </li>
-            <li>
-              <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="font-medium text-white hover:underline">
-                {t("linkedin")}
-              </a>
-            </li>
-            <li>
-              <a href={LINKS.resume} download className="font-medium text-white hover:underline">
-                {t("resume")}
-              </a>
-            </li>
-          </ul>
+          <SimpleSectionHead title={t("title")} lead={t("lead")} titleId="simple-contact-title" />
+          <div className="mt-12 grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+            <ul className="divide-y divide-[#e6e0d6] border-y border-[#e6e0d6]">
+              {CONTACT_ROWS.map((row) => (
+                <li key={row.key} className="grid gap-1 py-5 sm:grid-cols-[7.5rem_1fr] sm:items-baseline">
+                  <p className="text-sm text-[#1a5f7a]">{t("labelKey" in row ? row.labelKey : row.key)}</p>
+                  <a
+                    href={row.href}
+                    {...("external" in row && row.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    {...("download" in row && row.download ? { download: true } : {})}
+                    className="cursor-pointer break-all text-lg font-medium text-[#1b1a17] underline-offset-4 transition-colors hover:text-[#1a5f7a] hover:underline"
+                  >
+                    {"value" in row ? row.value : t("valueKey" in row ? row.valueKey : "resume")}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div className="border border-[#ddd6cb] bg-white p-6 md:p-8">
+              <h3 className="simple-title mb-6 text-2xl text-[#1b1a17]">{t("formTitle")}</h3>
+              <ContactForm />
+            </div>
+          </div>
         </SimpleReveal>
-        <div className="rounded-2xl bg-[#f6f4ef] p-6 text-[#1b1a17]">
-          <h3 className="simple-title mb-5 text-2xl">{t("formTitle")}</h3>
-          <ContactForm />
-        </div>
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 import { baseMetadata } from "@/lib/metadata";
-
-const locales = ["en", "fa"] as const;
+import { locales } from "@/navigation";
 
 const pages = [
   { path: "", changefreq: "monthly", priority: "1.0" },
@@ -26,10 +25,9 @@ export function GET() {
       const loc = `${siteUrl}/${locale}${path}`;
       const alternates = (
         [
-          ["en", `${siteUrl}/en${path}`],
-          ["fa", `${siteUrl}/fa${path}`],
-          ["x-default", `${siteUrl}/en${path}`],
-        ] as const
+          ...locales.map((item) => [item, `${siteUrl}/${item}${path}`] as const),
+          ["x-default", `${siteUrl}/en${path}`] as const,
+        ]
       )
         .map(
           ([hreflang, href]) =>

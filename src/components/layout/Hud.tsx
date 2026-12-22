@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Link } from "@/navigation";
+import { Link, locales } from "@/navigation";
 import { useNow } from "@/hooks/use-now";
 import { CHAPTERS, formatChapterTime } from "@/lib/watch/chapters";
 import { formatNumber, scrollToSection } from "@/lib/watch/navigation";
@@ -81,7 +81,7 @@ export default function Hud() {
             </span>
             <span className="hidden sm:inline">{soundOn ? t("soundOn") : t("soundOff")}</span>
           </button>
-          <LanguageDial />
+          {locales.length > 1 ? <LanguageDial /> : null}
         </div>
       </header>
 

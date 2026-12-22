@@ -15,7 +15,7 @@ export default async function SimpleExperience({ locale }: { locale: string }) {
     <section id="experience" aria-labelledby="simple-experience-title" className="scroll-mt-28 bg-[#f6f4ef]">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8">
         <SimpleReveal>
-          <SimpleSectionHead index="02" title={t("title")} lead={t("lead")} titleId="simple-experience-title" />
+          <SimpleSectionHead title={t("title")} lead={t("lead")} titleId="simple-experience-title" />
         </SimpleReveal>
 
         <ol className="mt-12 divide-y divide-[#e6e0d6] border-y border-[#e6e0d6]">

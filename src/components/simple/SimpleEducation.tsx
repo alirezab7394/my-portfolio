@@ -10,7 +10,7 @@ export default async function SimpleEducation() {
     <section id="education" aria-labelledby="simple-education-title" className="scroll-mt-28 bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8">
         <SimpleReveal>
-          <SimpleSectionHead index="05" title={t("title")} lead={t("lead")} titleId="simple-education-title" />
+          <SimpleSectionHead title={t("title")} lead={t("lead")} titleId="simple-education-title" />
           <ul className="mt-10 divide-y divide-[#e6e0d6] border-y border-[#e6e0d6]">
             {EDUCATION.map((item) => (
               <li key={item.id} className="grid gap-2 py-6 md:grid-cols-[10rem_1fr] md:items-baseline">

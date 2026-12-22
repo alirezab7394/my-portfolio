@@ -12,13 +12,11 @@ export const metadata: Metadata = {
         canonical: "/",
         languages: {
             en: "/en",
-            fa: "/fa",
         },
     },
     openGraph: {
         type: "website",
         locale: "en_US",
-        alternateLocale: "fa_IR",
         url: "https://www.alireza-bagheri.top",
         title: "Alireza Bagheri - Senior Front-End Developer",
         description: "Senior Front-End Developer with 8+ years of experience specializing in React and Next.js ecosystems. Expert in building scalable applications, implementing SSR solutions, and optimizing SEO performance.",

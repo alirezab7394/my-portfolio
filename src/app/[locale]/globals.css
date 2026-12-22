@@ -237,6 +237,49 @@ html:has(.simple-root) body {
   outline-offset: 3px;
 }
 
+.simple-root [data-slot="form-label"] {
+  color: #1b1a17;
+}
+
+.simple-root input[data-slot="form-control"],
+.simple-root textarea[data-slot="form-control"] {
+  min-height: 3rem;
+  border-radius: 0;
+  border-color: #ddd6cb;
+  background: #f6f4ef;
+  color: #1b1a17;
+  box-shadow: none;
+  font-size: 1rem;
+}
+
+.simple-root textarea[data-slot="form-control"] {
+  min-height: 8.5rem;
+}
+
+.simple-root input[data-slot="form-control"]::placeholder,
+.simple-root textarea[data-slot="form-control"]::placeholder {
+  color: #5f5a52;
+}
+
+.simple-root input[data-slot="form-control"]:focus-visible,
+.simple-root textarea[data-slot="form-control"]:focus-visible {
+  border-color: #1a5f7a;
+  box-shadow: none;
+}
+
+.simple-root form [data-slot="button"] {
+  height: 3rem;
+  border-radius: 0;
+  background: #1a5f7a;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.simple-root form [data-slot="button"]:hover {
+  background: #175368;
+}
+
 .simple-reveal {
   opacity: 1;
   transform: none;

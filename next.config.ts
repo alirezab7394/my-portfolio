@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/fa',
+        destination: '/en',
+        permanent: false,
+      },
+      {
+        source: '/fa/:path*',
+        destination: '/en/:path*',
+        permanent: false,
+      },
+      {
         source: '/:locale/simple',
         destination: '/:locale',
         permanent: true,

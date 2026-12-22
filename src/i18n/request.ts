@@ -1,18 +1,16 @@
 import { notFound } from 'next/navigation';
 import { getRequestConfig } from 'next-intl/server';
-
-// Can be imported from a shared config
-const locales = ['en', 'fa'];
+import { defaultLocale, locales } from '../navigation';
 
 export default getRequestConfig(async ({ requestLocale }) => {
     // Await the requestLocale since it's a Promise in Next.js 15
     const locale = await requestLocale;
 
     // Use default locale if none provided or invalid
-    const finalLocale = locale && locales.includes(locale) ? locale : 'fa';
+    const finalLocale = locale && (locales as readonly string[]).includes(locale) ? locale : defaultLocale;
 
     // Validate that the final locale is valid
-    if (!locales.includes(finalLocale)) notFound();
+    if (!(locales as readonly string[]).includes(finalLocale)) notFound();
 
     return {
         locale: finalLocale,

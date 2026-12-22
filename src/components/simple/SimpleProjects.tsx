@@ -14,7 +14,7 @@ export default async function SimpleProjects() {
     <section id="projects" aria-labelledby="simple-projects-title" className="scroll-mt-28 bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8">
         <SimpleReveal>
-          <SimpleSectionHead index="03" title={t("title")} lead={t("lead")} titleId="simple-projects-title" />
+          <SimpleSectionHead title={t("title")} lead={t("lead")} titleId="simple-projects-title" />
         </SimpleReveal>
 
         <div className="mt-14 space-y-20">
